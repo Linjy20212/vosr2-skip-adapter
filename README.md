@@ -1,4 +1,4 @@
-# VOSR2 SkipAdapter (zero_residual, MSE + 0.01 DISTS)
+# VOSR2 SkipAdapter (zero_residual)
 
 Single architecture, single loss, fixed default learning rates.
 
